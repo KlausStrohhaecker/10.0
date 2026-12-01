@@ -134,7 +134,9 @@
       "Item",
       "Description"
     ],
-    "open_libs": []
+    "open_libs": [
+      "Converter_DCDC"
+    ]
   },
   "library": {
     "sort_mode": 0
