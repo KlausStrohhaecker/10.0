@@ -20,7 +20,7 @@
     "net_inspector_width": -1,
     "properties_panel_width": 20,
     "properties_splitter_proportion": 0.5,
-    "right_panel_width": 220,
+    "right_panel_width": 492,
     "search_panel_dock_direction": 4,
     "search_panel_height": 695,
     "search_panel_width": 1533,
@@ -545,7 +545,7 @@
       "Description"
     ],
     "open_libs": [
-      "nll-SO"
+      "nll-rotary"
     ]
   },
   "meta": {

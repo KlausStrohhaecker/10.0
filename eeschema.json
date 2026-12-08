@@ -258,18 +258,8 @@
       "Description"
     ],
     "open_libs": [
-      "nll-misc",
-      "Driver_Motor",
-      "Auxiliary_Items",
-      "MCU_Module",
-      "RF_Module",
-      "Analog_ADC",
-      "Converter_ACDC",
-      "Driver_LED",
-      "Mechanical",
-      "nll-connector",
-      "RF_Bluetooth",
-      "Sensor_Pressure"
+      "-- Already Placed --",
+      "nll-RCL"
     ]
   },
   "lib_view": {
@@ -541,10 +531,10 @@
     "height": 936,
     "keep_symbol": false,
     "place_all_units": true,
-    "sash_pos_h": 1045,
+    "sash_pos_h": 1240,
     "sash_pos_v": 460,
     "sort_mode": 0,
-    "width": 1080
+    "width": 1404
   },
   "system": {
     "file_history": [
