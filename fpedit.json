@@ -150,8 +150,10 @@
     "active_layer_preset": "",
     "graphics_fill": true,
     "layer_presets": [],
+    "pad_clearance": true,
     "pad_fill": true,
     "pad_numbers": true,
+    "pad_use_via_color_for_normal_th_padstacks": false,
     "text_fill": true
   },
   "plugins": {
