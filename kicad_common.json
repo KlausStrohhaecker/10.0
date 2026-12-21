@@ -564,7 +564,7 @@
       },
       "Add New Destination": {
         "__geometry": {
-          "h": 302,
+          "h": 305,
           "w": 292,
           "x": 3059,
           "y": 720
@@ -642,12 +642,12 @@
         "__geometry": {
           "h": 394,
           "w": 543,
-          "x": 861,
-          "y": 1190
+          "x": 2936,
+          "y": 862
         },
         "wxChoice_0": 0,
         "wxTextCtrl_0": "3D step board export",
-        "wxTextCtrl_1": "./doc-output/${PROJECTNAME}_3D.stp"
+        "wxTextCtrl_1": "./doc-output/${PROJECTNAME}_3D"
       },
       "Barcode Properties": {
         "__geometry": {
@@ -1894,8 +1894,8 @@
         "__geometry": {
           "h": 701,
           "w": 1023,
-          "x": 1403,
-          "y": 985
+          "x": 3145,
+          "y": 919
         },
         "wxChoice_0": 0,
         "wxChoice_1": 0,
@@ -2100,12 +2100,12 @@
         "__geometry": {
           "h": 357,
           "w": 543,
-          "x": 861,
-          "y": 670
+          "x": 2752,
+          "y": 883
         },
         "wxChoice_0": 0,
-        "wxTextCtrl_0": "Schematic",
-        "wxTextCtrl_1": "./doc-output/"
+        "wxTextCtrl_0": "3D zipped step (.stpZ) board export",
+        "wxTextCtrl_1": "./doc-output"
       },
       "Footprint Field Properties": {
         "__geometry": {
